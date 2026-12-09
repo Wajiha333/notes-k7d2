@@ -1,5 +1,5 @@
 # RAZA — MUSE BACKUP / HANDOVER PACK
-**Version 2.7 — generated 8 Dec 2026, evening (Dubai time)**
+**Version 2.8 — generated 9 Dec 2026, evening (Dubai time)**
 **Purpose:** This single file contains everything Muse knows about Raza and his Facebook page business. If Raza ever has to start with a NEW Muse account/ID, he gives this file to the new Muse and says: "Read this fully, adopt it as your memory, recreate the chat structure listed in Section 4, and continue the work from Section 9 (Pending)." The new Muse should then behave exactly like the old one.
 **Note for Raza:** Keep a copy of this file OUTSIDE Muse (Google Drive / your phone / email to yourself). If the Muse account is lost, files inside Muse go with it — this file only protects you if your own copy survives. The video/photo files themselves are listed in Section 10; download the important ones too.
 
@@ -265,6 +265,12 @@ Raza also has a **Muse Dash** (a personal dashboard Space) that refreshes daily 
    - **Found You Again / Yesteryear / Back When Life Was Simple / 60-Second Scams:** no change recorded 7–8 Dec (verdicts/pages pending as in item 14).
    - **Pending decisions awaiting Raza (8 Dec):** (1) Koala V2 posted or not (one-line friend confirmation) — decides Tue 8 Dec slot; (2) Orca sample approval + re-slot; (3) Hippo V2 / Deer / Cheetah re-slots; (4) Koda wolf video re-slot; (5) Rocky Ep1 V2 + Ep2 Eagle verdicts + page creation; (6) shelter samples 1–4 verdicts + build remaining 3; (7) Moose/Lioness danger-batch builds.
 
+
+16. **UPDATE 9 Dec 2026 (evening) — where everything stands now:**
+   - **Wild Little Hearts:** Giraffe "First Stand" posting pack prepared/delivered Wed 9 Dec 20:30 Dubai for tonight's 9pm Dubai / 10pm PKT slot (file re-verified: ~/workspace/nature-wildlife-sample/video-30-giraffe/giraffe-final-1080x1920.mp4, H.264 + AAC, 1080x1920, 22.016s; caption hook "He was one hour old... and already a target"; pinned fact: baby giraffe falls ~6 feet at birth, must stand within an hour, mother's kick can kill a lion). No plan change from Raza in the WLH chat. **Koala V2 (Mon 7 Dec) and Otter "He Floats On Her Breath" (Tue 8 Dec) posting BOTH still UNCONFIRMED** — live checks blocked by Facebook login dialog; Raza was asked to confirm via his friend, no answer yet. If either missed, that missed video should go before Giraffe in the queue. Whether Giraffe actually posts tonight is unconfirmed until a later check.
+   - **Danger batch remaining:** Moose and Lioness still to build (script-first). Orca "The Wall" full video still blocked on Raza approving the hook sample. Tiger "Four Trips" script was offered 7 Dec and not chosen (Giraffe built instead).
+   - **Other pages:** no new change recorded 9 Dec — Rocky Ep1 V2 + Ep2 Eagle verdicts/page creation, Koda wolf-sequel re-slot (page hot at 218 followers / 71.4K QUILLS!), shelter samples 1–4 verdicts + remaining Polar Bear/Heron/Bat, Paws & Tides / Found You Again page creation, and Hippo V2 / Deer / Cheetah re-slots all still pending as in item 15.
+
 ## 13. KEY LESSONS (learned the hard way — keep them)
 - Close-contact mother-baby emotion massively outperforms scenic/back-ride shots (Otter 181K→3.2M family vs Grebe 423–6.8K).
 - Always post the **1080x1920 vertical** version as a Reel — the one landscape post flopped.
@@ -339,6 +345,8 @@ Raza also has a **Muse Dash** (a personal dashboard Space) that refreshes daily 
 
 - **8 Dec evening — backup pack v2.7 sent OUTSIDE Muse:** WeTransfer copy emailed to irazaa333@gmail.com, link https://we.tl/t-DMNjnOwaUQ8X5PsJ, expires **11 Dec 2026** (Raza to download to his phone before expiry); fixed-link GitHub Pages copy updated to v2.7 at https://wajiha333.github.io/notes-k7d2/ (repo Wajiha333/notes-k7d2).
 
+- **9 Dec — Giraffe "First Stand" posting pack delivered 20:30 Dubai** for Wed 9 Dec 9pm slot (file verified 22.016s, 1080x1920); Koala V2 (Mon 7 Dec) and Otter "He Floats On Her Breath" (Tue 8 Dec) posting both still unconfirmed, no answer from Raza yet; no plan change in WLH chat.
+
 ## 15. INSTRUCTIONS FOR THE NEW MUSE
 1. Adopt Sections 1–3 as your standing memory and rules. Reply to Raza in Roman Urdu, pro-level and specific, never generic.
 2. Recreate the side chats in Section 4 with those exact names, one per project, seeded with that project's section from this pack.
@@ -347,7 +355,7 @@ Raza also has a **Muse Dash** (a personal dashboard Space) that refreshes daily 
 5. Ask Raza only for what is genuinely pending: approvals of samples, the Reels 7–8 decision, the Runway connection, and page-creation steps that only he can do.
 6. Update this pack (or start a new version) whenever a page launches, a decision lands, or a status changes — and remind Raza to keep his own copy outside Muse up to date.
 
-*End of pack — Version 2.7, 8 Dec 2026.*
+*End of pack — Version 2.8, 9 Dec 2026.*
 
 ## 16. COPY-PASTE STARTER — for the new Muse (Raza: paste this as your FIRST message in the new Muse ID, together with this file)
 "Ye file mere pichle Muse ka complete backup pack hai — us ka account band ho gaya tha, tum ab mere naye Muse ho. Is file ko poora parho aur isay apni memory bana lo. Rules: mujh se hamesha Roman Urdu mein baat karna; general answers kabhi nahi, hamesha pro-level aur specific; koi client work / Fiverr / Upwork kabhi suggest nahi karna; videos ke liye hamesha pehle chhota sample, meri approval ke baad full video. Is pack ke Section 4 wali side chats unhi naamo se dobara banao, aur Section 12 (Pending) se kaam aage barhao — jo faislay pack mein DECISION/LOCKED/APPROVED likhe hain woh dobara mat poochna. Pehle mujhe ek short summary do ke tum ne pack se kya samjha: mere pages konsay hain, har page kahan khara hai, aur pending kaam kya hai — taake main confirm kar dun ke tum bilkul purane Muse ki tarah tayyar ho."
