@@ -1,5 +1,5 @@
 # RAZA — MUSE BACKUP / HANDOVER PACK
-**Version 3.0 — generated 11 Dec 2026, evening (Dubai time)**
+**Version 3.1 — generated 12 Dec 2026, evening (Dubai time)**
 **Purpose:** This single file contains everything Muse knows about Raza and his Facebook page business. If Raza ever has to start with a NEW Muse account/ID, he gives this file to the new Muse and says: "Read this fully, adopt it as your memory, recreate the chat structure listed in Section 4, and continue the work from Section 9 (Pending)." The new Muse should then behave exactly like the old one.
 **Note for Raza:** Keep a copy of this file OUTSIDE Muse (Google Drive / your phone / email to yourself). If the Muse account is lost, files inside Muse go with it — this file only protects you if your own copy survives. The video/photo files themselves are listed in Section 10; download the important ones too.
 
@@ -285,6 +285,11 @@ Raza also has a **Muse Dash** (a personal dashboard Space) that refreshes daily 
    - **Still pending:** Rocky Ep3 V2 / Ep4 / Ep5 / Ep6 verdicts + page creation; shelter samples remaining Polar Bear/Heron/Bat (Hen + Owl now in the 19–20 Dec WLH queue); Koda "The wolf came back" full video still unposted (missed Fri 4 Dec) while page is hot (218 followers, QUILLS! 71.4K at 7 Dec check); Paws & Tides (Ep1+2+3 buffer ready, Ep4 = "Pudding's First Mischief") and Found You Again (Elephant V2, Seal, Penguin ready) page creation; WLH Mon 21 + Tue 22 Dec concepts (idea-first); 1M-views challenge runs to 22 Dec.
 
 
+19. **UPDATE 12 Dec 2026 (evening) — where everything stands now:**
+   - **Wild Little Hearts — Mon 21 + Tue 22 Dec concepts PROPOSED, awaiting Raza's haan** (idea-first, neither approved nor built yet; concepts file ~/workspace/proactivity/wlh-dec21-22-concepts.md): **Mon 21 Dec = Rhino "The Mud"** (calf stuck in mud, lions circling, mother charges through reeds and frees him); **Tue 22 Dec = Humpback "On Her Head"** (newborn calf threatened by orcas, mother lifts him on her head so he can breathe, drives orcas off) — Tue 22 is the 1M-views challenge final night, so it carries the strongest concept.
+   - **Posting confirmations still missing:** Koala V2 (Mon 7 Dec), Otter "He Floats On Her Breath" (Thu 10 Dec pack delivered) and Giraffe/Hippo (Fri 11 Dec check-first pack delivered) — none confirmed posted; do not assume any of them posted. Queue stands: **Sat 12 Dec 9pm Dubai = Cheetah "The Decoy"** (8:30pm pack, check-first, Deer "First Steps" backup), **Sun 13 Dec 9pm Dubai = Koala V2 only** (same check-first/backup rule), then the locked Mon 14–Tue 22 Dec final stretch (item 18).
+   - **Still pending:** Raza's decision on the Rhino/Humpback concepts; Rocky Ep3 V2 / Ep4 / Ep5 / Ep6 verdicts + page creation; shelter samples remaining Polar Bear/Heron/Bat; Koda "The wolf came back" still unposted; Paws & Tides and Found You Again page creation; 1M-views challenge runs to 22 Dec.
+
 ## 13. KEY LESSONS (learned the hard way — keep them)
 - Close-contact mother-baby emotion massively outperforms scenic/back-ride shots (Otter 181K→3.2M family vs Grebe 423–6.8K).
 - Always post the **1080x1920 vertical** version as a Reel — the one landscape post flopped.
@@ -363,6 +368,7 @@ Raza also has a **Muse Dash** (a personal dashboard Space) that refreshes daily 
 
 - **9 Dec evening — backup pack v2.8 sent OUTSIDE Muse:** WeTransfer copy emailed to irazaa333@gmail.com, link https://we.tl/t-BHGK99rTbzSCB0dc, expires **12 Dec 2026** (Raza to download to his phone before expiry); fixed-link GitHub Pages copy updated and verified live at https://wajiha333.github.io/notes-k7d2/ showing v2.8 (repo Wajiha333/notes-k7d2, commit a842885 "Update backup pack to Version 2.8"). No verification code needed on either channel; snapshot saved at ~/workspace/backup-pack-state/last-sent.md. (Note: the emailed and GitHub copies are v2.8 as sent; this delivery line itself was added to the pack after sending, so it first appears on the live page with the next refresh.)
 
+- **12 Dec — WLH Mon 21 Rhino "The Mud" + Tue 22 Humpback "On Her Head" concepts proposed, awaiting Raza's haan; posting confirmations still missing for Koala V2 / Otter Thu 10 / Giraffe-Hippo Fri 11** (details in Section 12, item 19).
 - **11 Dec — Rocky Ep3 Blizzard rejected, Mountain Lion V1 rejected / V2 delivered, Ep4 "The Leap", Ep5 "The Falls Leap", Ep6 "The Near Fall" delivered; WLH 14–22 Dec final-stretch queue LOCKED by Raza, Orca full + Moose V2 (V1 do-not-post) + Lioness built** (details in Section 12, item 18; action-check rule in Section 2, rule 18).
 
 ## 15. INSTRUCTIONS FOR THE NEW MUSE
